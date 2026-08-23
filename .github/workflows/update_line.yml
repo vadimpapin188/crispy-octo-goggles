@@ -1,0 +1,55 @@
+name: Update Random Line
+
+on:
+  schedule:
+    # Запуск каждые 5 минут
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      line_number:
+        description: '5'
+        required: true
+        type: number
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Git
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+
+      - name: Update line in file
+        env:
+          LINE_NUM: ${{ inputs.line_number }}
+        run: |
+          # Укажи здесь путь к нужному файлу в репозитории
+          FILE_PATH="pl.m3u"
+          
+          if [ -z "$LINE_NUM" ]; then
+            echo "Ошибка: номер строки не указан!"
+            exit 1
+          fi
+
+          # Список ссылок на выбор
+          URLS=(
+            "https://github.com/vadimpapin188/crispy-octo-goggles/releases/download/Pul/default.mp4"
+            "https://github.com/vadimpapin188/crispy-octo-goggles/releases/download/Li/20260703_114335.mp4"
+          )
+
+          # Выбираем случайную ссылку
+          RANDOM_URL="${URLS[$RANDOM % ${#URLS[@]}]}"
+
+          echo "Меняем строку №$LINE_NUM на: $RANDOM_URL"
+
+          # Заменяем конкретную строку в файле с помощью awk
+          awk -v n="$LINE_NUM" -v new_val="$RANDOM_URL" 'NR == n {print new_val; next} {print}' "$FILE_PATH" > "${FILE_PATH}.tmp" && mv "${FILE_PATH}.tmp" "$FILE_PATH"
+
+      - name: Commit and push changes
+        run: |
+          git add .
+          git diff --quiet && git diff --cached --quiet || (git commit -m "Auto-update line from GitHub Actions" && git push)
