@@ -17,5 +17,13 @@
     <desc>Test.</desc>
     <category>Test</category>
   </programme>
+<channel id="telekanal24_music">
+    <display-name>Телеканал 24 Музыка</display-name>
+  </channel>
+<programme start="20260619193000 +0500" stop="20300319200000 +0500" channel="testchannel1">
+    <title>Test</title>
+    <desc>Test.</desc>
+    <category>Test</category>
+  </programme>
 </tv>
 
