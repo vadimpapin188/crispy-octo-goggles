@@ -4,11 +4,11 @@
     <display-name>Телеканал 24</display-name>
   </channel>
 
-  <programme start="20260319193000 +0500" stop="20290319200000 +0500" channel="tk24">
-    <title>Эфир телеканала 24</title>
-    <desc>Информационно-развлекательный блок: новости, премьера 2 серии 15 сезона "Жизни младенца" и многое другое.</desc>
-    <category>Развлекательное</category>
-  </programme>
+ <programme start="20261128112000 +0500" stop="20261128112400 +0500" channel="tk24">
+    <title>Новости (от 27 ноября)</title>
+    <desc>Смотрите главные новости,на все темы</desc>
+    <category>Новости</category>
+</programme>
   <channel id="testchannel1">
     <display-name>Test 1</display-name>
   </channel>
