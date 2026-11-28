@@ -25,5 +25,15 @@
     <desc>Test.</desc>
     <category>Test</category>
   </programme>
+<programme start="20261128110000 +0500" stop="20261128111000 +0500" channel="telekanal24_music">
+    <title>Музыка здесь 24/7</title>
+    <desc>Музыкальная программа.</desc>
+    <category>Музыкальные</category>
+</programme>
+<programme start="20261128111000 +0500" stop="20261128112000 +0500" channel="telekanal24_music">
+    <title>Музыка здесь 24/7</title>
+    <desc>Музыкальная программа.</desc>
+    <category>Музыкальные</category>
+</programme>
 </tv>
 
