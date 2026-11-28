@@ -12,3 +12,5 @@ http://github.com/vadimpapin188/crispy-octo-goggles/releases/download/G/Gugug.mp
 https://github.com/vadimpapin188/crispy-octo-goggles/releases/download/Li/VeronikaTV11.mp4
 #EXTINF:-1 tvg-id="testchannel1" group-title="Тестовые/Тех.поддержка",Test
 https://github.com/vadimpapin188/crispy-octo-goggles/raw/refs/heads/main/sm1.mp4
+#EXTINF:-1 tvg-id="telekanal24_music" group-title="Музыка", Телеканал 24 Музыка 
+https://github.com/vadimpapin188/crispy-octo-goggles/releases/download/H/lv_0_20261128102302.mp4
